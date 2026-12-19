@@ -18,9 +18,7 @@ catboost_info/
 lightning_logs/
 mlruns/
 
-# Exam artifacts & local datasets (не засорять шаблон своими данными)
-streamlit_app/artifacts/*
-!streamlit_app/artifacts/.gitkeep
+# Local artifacts & datasets (не засорять шаблон своими данными)
 *.joblib
 *.pkl
 *.csv
