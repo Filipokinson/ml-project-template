@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Model training temporary folders
+catboost_info/
+lightning_logs/
+mlruns/
+
+# Exam artifacts & local datasets (не засорять шаблон своими данными)
+streamlit_app/artifacts/*
+!streamlit_app/artifacts/.gitkeep
+*.joblib
+*.pkl
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.png
+*.jpg
+*.jpeg
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
